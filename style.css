@@ -1,0 +1,145 @@
+/* General reset and body styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  position: sticky;
+  top: 0;
+  background: #111;
+  padding: 15px 20px;
+  text-align: center;
+  z-index: 10;
+  border-bottom: 2px solid #222;
+}
+
+header h1 {
+  margin: 0 0 12px;
+  font-size: 22px;
+  color: #fff;
+}
+
+header input {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 12px;
+  border: 2px solid #444;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #222;
+  color: #fff;
+}
+
+header input::placeholder {
+  color: #888;
+}
+
+/* Main content wrapper */
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Soundboard grid */
+#soundboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 18px;
+  width: 100%;
+}
+
+/* Buttons */
+.sound-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #aaa;
+  background: #1b1b1b;
+  border: 2px solid #333;
+  border-radius: 12px;
+  padding: 10px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease, border 0.15s ease;
+}
+
+.sound-btn:hover {
+  background: #262626;
+  border-color: #555;
+  transform: scale(1.05);
+}
+
+.sound-btn:active {
+  background: #333;
+  transform: scale(0.95);
+}
+
+/* Button image (square crop) */
+.sound-btn img {
+  width: 100%;
+  aspect-ratio: 1 / 1;       /* Make it a perfect square */
+  border-radius: 8px;
+  object-fit: cover;          /* Crop to fill the square */
+  margin-bottom: 8px;
+}
+
+/* Button labels */
+.sound-btn .label {
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.sound-btn .label strong {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 2px;
+}
+
+.sound-btn .label small {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* --- Mobile layout --- */
+@media (max-width: 600px) {
+  main {
+    padding: 15px;
+  }
+
+  #soundboard {
+    grid-template-columns: repeat(2, 1fr); /* force 2 columns */
+    gap: 12px;
+  }
+
+  .sound-btn {
+    padding: 8px;
+  }
+
+  .sound-btn .label strong {
+    font-size: 14px;
+  }
+
+  .sound-btn .label small {
+    font-size: 11px;
+  }
+
+  header h1 {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+
+  header input {
+    max-width: 100%; /* full width search on mobile */
+  }
+}
