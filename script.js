@@ -1,6 +1,6 @@
 // List of sounds with metadata
 const SOUNDS = [
-  { id:'bfh', title:'BFH', subtitle:'Big fat hog', img:'img/bfh.jpg', file:'sounds/bfh.mp3' },
+  { id:'bfh', title:'BFH', subtitle:'Big fat hog', img:'img/BFH.jpg', file:'sounds/BFH.mp3' },
   { id:'homerd', title:'Homer Nerd', subtitle:'NERD', img:'img/homerd.jpg', file:'sounds/homerd.mp3' },
   { id:'rolln', title:'Keep on rolling', subtitle:'babyyy', img:'img/rolln.jpg', file:'sounds/rolln.mp3' },
   { id:'welcum', title:'WELCOME', subtitle:'to the cum zone', img:'img/welcum.jpg', file:'sounds/welcum.mp3' },
@@ -87,3 +87,4 @@ if (searchInput) {
     });
   });
 }
+
